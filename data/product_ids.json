@@ -354,6 +354,11 @@
   "model": "38599-999-899",
   "brand": "Jabra"
  },
+ "https://www.alternate.de/Jabra/Evolve3-85-Headset/html/product/100195377": {
+  "ean": "5706991034394",
+  "model": "38599-999-889",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve3-85-Headset/html/product/100195382": {
   "ean": "5706991034417",
   "model": "38599-989-989",
@@ -752,6 +757,11 @@
  "https://www.alternate.de/Xiaomi/Redmi-Buds-8-Active-Kopfhörer/html/product/100205904": {
   "ean": "6932554464233",
   "model": "BHR08JTGL",
+  "brand": "Xiaomi"
+ },
+ "https://www.alternate.de/Xiaomi/Redmi-Buds-8-Active-Kopfhörer/html/product/100205905": {
+  "ean": "6932554464240",
+  "model": null,
   "brand": "Xiaomi"
  },
  "https://www.alternate.de/Xiaomi/Redmi-Buds-8-Lite-Kopfhörer/html/product/100205909": {
@@ -1859,6 +1869,11 @@
   "model": "WH1000XM6G.CE7",
   "brand": "Sony"
  },
+ "https://www.coolblue.nl/product/983945/huawei-freeclip-2s-blauw.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Huawei"
+ },
  "https://www.coolblue.nl/product/984102/shokz-openfit-air-2-blauw.html": {
   "ean": null,
   "model": "T520-ST-IB",
@@ -2078,6 +2093,11 @@
   "ean": null,
   "model": "890101-0120",
   "brand": "Bose"
+ },
+ "https://www.coolblue.nl/product/988750/sonos-ace-ultra-blauw.html": {
+  "ean": null,
+  "model": "ACEULWW1AGAV",
+  "brand": "Sonos"
  },
  "https://www.ldlc.com/fiche/PB00234265.html": {
   "ean": "0190198084408",
@@ -4534,6 +4554,11 @@
   "model": "S7835597",
   "brand": "Nothing"
  },
+ "https://www.morele.net/sluchawki-oneodio-a10-czarne-12789417/": {
+  "ean": "6974028140380",
+  "model": "RC045443",
+  "brand": "OneOdio"
+ },
  "https://www.morele.net/sluchawki-oneplus-nord-buds-4-pro-czarne-opnb4pblk-16219414/": {
   "ean": "6921815631309",
   "model": "OPNB4PBLK",
@@ -4577,6 +4602,11 @@
  "https://www.morele.net/sluchawki-philips-tat1300-czarne-tat1300bk-00-600075455/": {
   "ean": "4895229176935",
   "model": "TAT1300BK/00",
+  "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-philips-tat1300-niebieskie-tat1300lb-00-600134774/": {
+  "ean": "4895229176959",
+  "model": "TAT1300LB/00",
   "brand": "Philips"
  },
  "https://www.morele.net/sluchawki-philips-tat2139bk-00-13331014/": {
