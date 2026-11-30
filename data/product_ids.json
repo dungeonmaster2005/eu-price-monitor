@@ -139,6 +139,11 @@
   "model": "CA-9011281-EU",
   "brand": "Corsair"
  },
+ "https://www.alternate.de/Corsair/HS65-v2-0-Wireless-Generalüberholt-Gaming-Headset/html/product/100192524": {
+  "ean": "0840006652212",
+  "model": "CA-9011286-EU/RF",
+  "brand": "Corsair"
+ },
  "https://www.alternate.de/Corsair/Virtuoso-RGB-Wireless-XT-Gaming-Headset/html/product/1761075": {
   "ean": "0840006605836",
   "model": "CA-9011188-EU",
@@ -939,6 +944,11 @@
   "model": null,
   "brand": "Sennheiser"
  },
+ "https://www.coolblue.nl/product/944485/sennheiser-momentum-true-wireless-4-wit.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.coolblue.nl/product/945516/jbl-tour-pro-3-tws-zwart.html": {
   "ean": null,
   "model": "JBLTOURPRO3BLK",
@@ -1049,6 +1059,11 @@
   "model": null,
   "brand": "JLAB"
  },
+ "https://www.coolblue.nl/product/951362/jlab-jbuds-lux-anc-wit.html": {
+  "ean": null,
+  "model": null,
+  "brand": "JLAB"
+ },
  "https://www.coolblue.nl/product/952360/sony-wh-1000xm5-roze.html": {
   "ean": null,
   "model": "WH1000XM5P.CE7",
@@ -1143,6 +1158,11 @@
   "ean": null,
   "model": null,
   "brand": "Huawei"
+ },
+ "https://www.coolblue.nl/product/953676/jlab-jbuds-sport-anc-4-grijs.html": {
+  "ean": null,
+  "model": "IEUEBJBSPTANCRGPH84",
+  "brand": "JLAB"
  },
  "https://www.coolblue.nl/product/953954/bose-quietcomfort-earbuds-zwart.html": {
   "ean": null,
@@ -1259,6 +1279,11 @@
   "model": "B3062G11",
   "brand": "Soundcore by Anker"
  },
+ "https://www.coolblue.nl/product/961914/soundcore-space-one-pro-wit.html": {
+  "ean": null,
+  "model": "B3062G21",
+  "brand": "Soundcore by Anker"
+ },
  "https://www.coolblue.nl/product/962044/sony-wf-c710n-zwart.html": {
   "ean": null,
   "model": "WFC710NB.CE7",
@@ -1344,6 +1369,16 @@
   "model": "A3957G51",
   "brand": "Soundcore by Anker"
  },
+ "https://www.coolblue.nl/product/964776/soundcore-aeroclip-zwart.html": {
+  "ean": null,
+  "model": "A3388G11",
+  "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/964777/soundcore-aeroclip-wit.html": {
+  "ean": null,
+  "model": "A3388G21",
+  "brand": "Soundcore by Anker"
+ },
  "https://www.coolblue.nl/product/964871/jbl-sense-lite-zwart.html": {
   "ean": null,
   "model": "JBLSENSELITEBLK",
@@ -1404,9 +1439,24 @@
   "model": "884367-1500",
   "brand": "Bose"
  },
+ "https://www.coolblue.nl/product/965479/soundcore-aerofit-2-zwart.html": {
+  "ean": null,
+  "model": "A3874G11",
+  "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/965481/soundcore-aerofit-2-blauw.html": {
+  "ean": null,
+  "model": "A3874G31",
+  "brand": "Soundcore by Anker"
+ },
  "https://www.coolblue.nl/product/965594/jlab-epic-open-sport-zwart.html": {
   "ean": null,
   "model": "IEUEBEPOPSPRTRBLK82",
+  "brand": "JLAB"
+ },
+ "https://www.coolblue.nl/product/965596/jlab-flex-open-air-clip-zwart.html": {
+  "ean": null,
+  "model": "IEUEBFLEXRBLK124",
   "brand": "JLAB"
  },
  "https://www.coolblue.nl/product/966502/nothing-headphone-1-wit.html": {
@@ -1559,6 +1609,11 @@
   "model": "FP46612",
   "brand": "Bowers & Wilkins"
  },
+ "https://www.coolblue.nl/product/975219/jlab-jbuds-pods-anc-tws.html": {
+  "ean": null,
+  "model": "IEUEBJBPODSRBLK124",
+  "brand": "JLAB"
+ },
  "https://www.coolblue.nl/product/975220/jlab-epic-pods-anc-zwart.html": {
   "ean": null,
   "model": "IEUEBEPPODSRBLK124",
@@ -1649,14 +1704,29 @@
   "model": "MHWM4ZM/A",
   "brand": "Apple"
  },
+ "https://www.coolblue.nl/product/977433/apple-airpods-max-2-oranje.html": {
+  "ean": null,
+  "model": "MHWN4ZM/A",
+  "brand": "Apple"
+ },
  "https://www.coolblue.nl/product/977434/apple-airpods-max-2-paars.html": {
   "ean": null,
   "model": "MHWP4ZM/A",
   "brand": "Apple"
  },
+ "https://www.coolblue.nl/product/977881/soundcore-c50i-zwart.html": {
+  "ean": null,
+  "model": "D1101G11",
+  "brand": "Soundcore by Anker"
+ },
  "https://www.coolblue.nl/product/978811/soundcore-aerofit-2-pro-zwart.html": {
   "ean": null,
   "model": "A3875G11",
+  "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/978812/soundcore-aerofit-2-pro-wit.html": {
+  "ean": null,
+  "model": "A3875G21",
   "brand": "Soundcore by Anker"
  },
  "https://www.coolblue.nl/product/978813/soundcore-aerofit-2-pro-blauw.html": {
