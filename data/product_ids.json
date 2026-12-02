@@ -49,6 +49,11 @@
   "model": "MKFT4ZM/A",
   "brand": "Apple"
  },
+ "https://www.alternate.de/Apple/AirPods-Max-2-Headset/html/product/100194387": {
+  "ean": "0195951039411",
+  "model": "MHWM4ZM/A",
+  "brand": "Apple"
+ },
  "https://www.alternate.de/Apple/AirPods-Max-2-Mitternacht-Headset/html/product/100194385": {
   "ean": "0195951039176",
   "model": "MHWK4ZM/A",
@@ -324,6 +329,11 @@
   "model": "6699-833-499",
   "brand": "Jabra"
  },
+ "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876676": {
+  "ean": "5706991026566",
+  "model": "20797-999-899",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876686": {
   "ean": "5706991026603",
   "model": "20797-999-889",
@@ -522,6 +532,11 @@
  "https://www.alternate.de/Razer/BlackShark-V3-for-PlayStation-Gaming-Headset/html/product/100145958": {
   "ean": "8887910061701",
   "model": "RZ04-05410300-R3G1",
+  "brand": "Razer"
+ },
+ "https://www.alternate.de/Razer/Hammerhead-V3-HyperSpeed-Headset/html/product/100199564": {
+  "ean": "8887910061732",
+  "model": "RZ12-05610100-R3G1",
   "brand": "Razer"
  },
  "https://www.alternate.de/Razer/Kraken-V4-Generalüberholt-Gaming-Headset/html/product/100193171": {
@@ -799,6 +814,11 @@
   "model": null,
   "brand": "tonies"
  },
+ "https://www.coolblue.nl/product/546187/sennheiser-rs-175.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.coolblue.nl/product/871043/pioneer-dj-hdj-cue1bt-zwart.html": {
   "ean": null,
   "model": "HCJ-CUE1BT-K",
@@ -869,6 +889,11 @@
   "model": "WH1000XM5L.CE7",
   "brand": "Sony"
  },
+ "https://www.coolblue.nl/product/926433/jvc-ha-s36w-zwart.html": {
+  "ean": null,
+  "model": "HAS36WBU",
+  "brand": "JVC"
+ },
  "https://www.coolblue.nl/product/930309/jbl-tune-770nc-zwart.html": {
   "ean": null,
   "model": "JBLT770NCBLK",
@@ -927,6 +952,11 @@
  "https://www.coolblue.nl/product/936950/bowers-wilkins-px7-s2e-groen.html": {
   "ean": null,
   "model": "FP44555",
+  "brand": "Bowers & Wilkins"
+ },
+ "https://www.coolblue.nl/product/936951/bowers-wilkins-px7-s2e-grijs.html": {
+  "ean": null,
+  "model": "FP44547",
   "brand": "Bowers & Wilkins"
  },
  "https://www.coolblue.nl/product/943645/sennheiser-momentum-4-wireless-grijs.html": {
@@ -1909,6 +1939,16 @@
   "model": "A10600164",
   "brand": "Nothing Tech"
  },
+ "https://www.coolblue.nl/product/980943/nothing-ear-3a-geel.html": {
+  "ean": null,
+  "model": "A10600163",
+  "brand": "Nothing Tech"
+ },
+ "https://www.coolblue.nl/product/980944/nothing-ear-3a-roze.html": {
+  "ean": null,
+  "model": "A10600162",
+  "brand": "Nothing Tech"
+ },
  "https://www.coolblue.nl/product/981606/sennheiser-hdb-630-zwart.html": {
   "ean": null,
   "model": null,
@@ -2729,6 +2769,11 @@
   "model": "AKGN9HYBRIDBLK",
   "brand": "AKG"
  },
+ "https://www.ldlc.com/fiche/PB00666266.html": {
+  "ean": "3666339271299",
+  "model": "DKBHS6PUSLK",
+  "brand": "DKNY"
+ },
  "https://www.ldlc.com/fiche/PB00666762.html": {
   "ean": "4975769481703",
   "model": "HA-S95N-B-U",
@@ -2878,6 +2923,11 @@
   "ean": "3700460208165",
   "model": "M-278FB",
   "brand": "Muse"
+ },
+ "https://www.ldlc.com/fiche/PB00700864.html": {
+  "ean": "5902983626053",
+  "model": "AGDAOHUS100032",
+  "brand": "Forever"
  },
  "https://www.ldlc.com/fiche/PB00702613.html": {
   "ean": "0714346347667",
@@ -3453,6 +3503,11 @@
   "ean": "6941030727045",
   "model": "EAR9581",
   "brand": "Linq"
+ },
+ "https://www.ldlc.com/fiche/PB00765912.html": {
+  "ean": "0195951408682",
+  "model": "MKU14ZM/A",
+  "brand": "Apple"
  },
  "https://www.mironet.cz/aiwa-ebtw150wt-bila-bezdratova-sluchatka-mikrofon-bluetooth-50+dp1015458/": {
   "ean": null,
@@ -4064,9 +4119,19 @@
   "model": "A3062G21",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-space-one-pro-czarne-a3062g11-14214305/": {
+  "ean": "0194644186845",
+  "model": "A3062G11",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-apple-airpods-3-mme73zm-a-9390364/": {
   "ean": "194252818466",
   "model": "MME73ZM/A",
+  "brand": "Apple"
+ },
+ "https://www.morele.net/sluchawki-apple-airpods-4-mxp63zm-a-14152351/": {
+  "ean": "195949688522",
+  "model": "MXP63ZM/A",
   "brand": "Apple"
  },
  "https://www.morele.net/sluchawki-apple-airpods-4-with-active-noise-cancellation-biale-mxp93zm-a-14148595/": {
@@ -4614,6 +4679,11 @@
   "model": "A10600099",
   "brand": "Nothing"
  },
+ "https://www.morele.net/sluchawki-nothing-cmf-buds-neo-czarne-600815771/": {
+  "ean": "6974434228726",
+  "model": null,
+  "brand": "Nothing"
+ },
  "https://www.morele.net/sluchawki-nothing-cmf-pro-ciemnoszare-15613255/": {
   "ean": "6974434226722",
   "model": "A11300008",
@@ -4649,9 +4719,19 @@
   "model": "TAH3209BG/00",
   "brand": "Philips"
  },
+ "https://www.morele.net/sluchawki-philips-tah6000-czarne-tah6000bk-00-600134786/": {
+  "ean": "4895229176973",
+  "model": "TAH6000BK/00",
+  "brand": "Philips"
+ },
  "https://www.morele.net/sluchawki-philips-tak4200ct-15372993/": {
   "ean": "4895229158962",
   "model": "TAK4200CT/00",
+  "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-philips-tak5500al-15607544/": {
+  "ean": "4895229160354",
+  "model": "TAK5500AL/00",
   "brand": "Philips"
  },
  "https://www.morele.net/sluchawki-philips-tak5500rt-15649438/": {
@@ -4707,6 +4787,11 @@
  "https://www.morele.net/sluchawki-samsung-buds-core-biale-sm-r410-15752504/": {
   "ean": "8806097349228",
   "model": "SM-R410",
+  "brand": "Samsung"
+ },
+ "https://www.morele.net/sluchawki-samsung-buds-core-czarne-sm-r410-15747962/": {
+  "ean": "8806097349235",
+  "model": "SM-R410NZKA",
   "brand": "Samsung"
  },
  "https://www.morele.net/sluchawki-samsung-galaxy-buds3-fe-czarne-sm-r420nzk-15494779/": {
@@ -4779,6 +4864,11 @@
   "model": null,
   "brand": "Sennheiser"
  },
+ "https://www.morele.net/sluchawki-sennheiser-momentum-true-wireless-5-miedziane-600561460/": {
+  "ean": "4260752332170",
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.morele.net/sluchawki-shokz-openrun-pro-2-czarne-s820-st-bk-14504312/": {
   "ean": "810092678922",
   "model": "S820-ST-BK",
@@ -4792,6 +4882,11 @@
  "https://www.morele.net/sluchawki-sony-sluchawki-bluetooth-wh-ch520-12892033/": {
   "ean": "5013493458925",
   "model": "S7822532",
+  "brand": "Sony"
+ },
+ "https://www.morele.net/sluchawki-sony-srebrne-wf1000xm5s-ce7-13174860/": {
+  "ean": "4548736143548",
+  "model": "WF1000XM5S.CE7",
   "brand": "Sony"
  },
  "https://www.morele.net/sluchawki-sony-ult-wear-biale-wh-ult900n-13224885/": {
