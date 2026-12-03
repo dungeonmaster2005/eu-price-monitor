@@ -154,6 +154,11 @@
   "model": "CA-9011188-EU",
   "brand": "Corsair"
  },
+ "https://www.alternate.de/Dell/Alienware-Pro-Wireless-Lunar-Light-Gaming-Headset/html/product/100208533": {
+  "ean": "5397184911662",
+  "model": "PRO-HS-W-DEAM",
+  "brand": "Dell"
+ },
  "https://www.alternate.de/Dell/WL3024-Headset/html/product/100035009": {
   "ean": "5397184820391",
   "model": "WL3024-DWW",
@@ -193,6 +198,16 @@
   "ean": "5714708006848",
   "model": null,
   "brand": "EPOS | Sennheiser"
+ },
+ "https://www.alternate.de/EPOS/ADAPT-560-II-Headset/html/product/100079448": {
+  "ean": "5714708009627",
+  "model": null,
+  "brand": "EPOS"
+ },
+ "https://www.alternate.de/EPOS/IMPACT-1061T-ANC-Headset/html/product/100079511": {
+  "ean": "5714708009757",
+  "model": null,
+  "brand": "EPOS"
  },
  "https://www.alternate.de/Fairphone/Fairbuds-2-Kopfhörer/html/product/100226886": {
   "ean": "8718819370789",
@@ -557,6 +572,11 @@
  "https://www.alternate.de/Samsung/Galaxy-Buds-4-Pro-Kopfhörer/html/product/100191816": {
   "ean": "8806097984832",
   "model": "SM-R640NZKADBT",
+  "brand": "Samsung"
+ },
+ "https://www.alternate.de/Samsung/Galaxy-Buds-4-Pro-Kopfhörer/html/product/100191818": {
+  "ean": "8806097985341",
+  "model": "SM-R640NZWADBT",
   "brand": "Samsung"
  },
  "https://www.alternate.de/Samsung/Galaxy-Buds-4-Pro-Kopfhörer/html/product/100207425": {
@@ -1478,6 +1498,11 @@
   "ean": null,
   "model": "A3874G31",
   "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/965562/fairphone-fairbuds-true-wireless-earbuds-zwart.html": {
+  "ean": null,
+  "model": "AUFEAR-1ZW-WW2",
+  "brand": "Fairphone"
  },
  "https://www.coolblue.nl/product/965594/jlab-epic-open-sport-zwart.html": {
   "ean": null,
@@ -4239,6 +4264,11 @@
   "model": null,
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-inspire-xh1-sound-by-bose-biale-a00085701233-00-15519009/": {
+  "ean": "6932172693046",
+  "model": "A00085701233-00",
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-inspire-xh1-sound-by-bose-czarne-a00085701123-00-15519008/": {
   "ean": "6932172693039",
   "model": "A00085701123-00",
@@ -4682,6 +4712,11 @@
  "https://www.morele.net/sluchawki-nothing-cmf-buds-neo-czarne-600815771/": {
   "ean": "6974434228726",
   "model": null,
+  "brand": "Nothing"
+ },
+ "https://www.morele.net/sluchawki-nothing-cmf-buds-pro-2-niebieskie-a10600079-600476592/": {
+  "ean": "6974434222830",
+  "model": "A10600079",
   "brand": "Nothing"
  },
  "https://www.morele.net/sluchawki-nothing-cmf-pro-ciemnoszare-15613255/": {
