@@ -329,6 +329,11 @@
   "model": "JBLT680NCBLK",
   "brand": "JBL"
  },
+ "https://www.alternate.de/Jabra/Engage-75-SE-Stereo-Headset/html/product/100072902": {
+  "ean": "5706991031317",
+  "model": "9659-583-111",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve-65-TE-USB-A-MS-Stereo-Headset/html/product/100072907": {
   "ean": "5706991031515",
   "model": "6699-833-309",
@@ -1262,6 +1267,11 @@
  "https://www.coolblue.nl/product/955368/jbl-tune-buds-2-zwart.html": {
   "ean": null,
   "model": "JBLTBUDS2BLK",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/955398/jbl-tune-flex-2-ghost-wit.html": {
+  "ean": null,
+  "model": "JBLTFLEX2GWHT",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/955410/jbl-jr470nc-blauw.html": {
@@ -3324,6 +3334,11 @@
   "model": "A10600163",
   "brand": "Nothing"
  },
+ "https://www.ldlc.com/fiche/PB00747502.html": {
+  "ean": "6974434228740",
+  "model": "NTG28740",
+  "brand": "Nothing"
+ },
  "https://www.ldlc.com/fiche/PB00747794.html": {
   "ean": "3701738900774",
   "model": "M-238 BCW",
@@ -4814,6 +4829,16 @@
   "model": "8G7T7AA",
   "brand": "Poly"
  },
+ "https://www.morele.net/sluchawki-powerlocus-bobo-cat-ears-kids-rozowe-14853611/": {
+  "ean": "5060650752983",
+  "model": null,
+  "brand": "PowerLocus"
+ },
+ "https://www.morele.net/sluchawki-powerlocus-p2-kocie-uszy-fioletowo-rozowe-14936246/": {
+  "ean": "5060726254496",
+  "model": null,
+  "brand": "PowerLocus"
+ },
  "https://www.morele.net/sluchawki-qcy-h3s-biale-600077293/": {
   "ean": "6957141411223",
   "model": null,
@@ -4832,6 +4857,11 @@
  "https://www.morele.net/sluchawki-samsung-galaxy-buds3-fe-czarne-sm-r420nzk-15494779/": {
   "ean": "8806097621041",
   "model": "SM-R420NZKAEUB",
+  "brand": "Samsung"
+ },
+ "https://www.morele.net/sluchawki-samsung-galaxy-buds3-fe-szare-sm-r420nzaaeue-15487661/": {
+  "ean": "8806097621232",
+  "model": "SM-R420NZAAEUE",
   "brand": "Samsung"
  },
  "https://www.morele.net/sluchawki-samsung-galaxy-buds3-pro-srebrne-sm-r630nza-13269230/": {
@@ -4989,6 +5019,11 @@
   "model": "WHCH720NP.CE7",
   "brand": "Sony"
  },
+ "https://www.morele.net/sluchawki-sony-whch720-biale-whch720nw-ce7-12805158/": {
+  "ean": "5715063271261",
+  "model": "WHCH720NW.CE7",
+  "brand": "Sony"
+ },
  "https://www.morele.net/sluchawki-sony-whch720-czarne-whch720nb-ce7-12865752/": {
   "ean": "4548736142428",
   "model": "WHCH720NB.CE7",
@@ -4997,6 +5032,11 @@
  "https://www.morele.net/sluchawki-sony-whch720-niebieskie-whch720nl-ce7-12805159/": {
   "ean": "4548736143012",
   "model": "WHCH720NL.CE7",
+  "brand": "Sony"
+ },
+ "https://www.morele.net/sluchawki-sony-wi-c100-czarne-10795087/": {
+  "ean": "4548736133877",
+  "model": "WIC100B.CE7",
   "brand": "Sony"
  },
  "https://www.morele.net/sluchawki-sony-wi-c200-czarne-6296029/": {
