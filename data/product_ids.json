@@ -1294,6 +1294,11 @@
   "model": null,
   "brand": "Marshall"
  },
+ "https://www.coolblue.nl/product/956284/marshall-major-v-zwart.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Marshall"
+ },
  "https://www.coolblue.nl/product/956285/marshall-major-v-bruin.html": {
   "ean": null,
   "model": null,
@@ -4777,6 +4782,11 @@
  "https://www.morele.net/sluchawki-philips-tak4200ct-15372993/": {
   "ean": "4895229158962",
   "model": "TAK4200CT/00",
+  "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-philips-tak4200mp-15372987/": {
+  "ean": "4895229158979",
+  "model": "TAK4200MP/00",
   "brand": "Philips"
  },
  "https://www.morele.net/sluchawki-philips-tak5500al-15607544/": {
