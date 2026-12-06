@@ -2004,6 +2004,11 @@
   "model": "895491-0100",
   "brand": "Bose"
  },
+ "https://www.coolblue.nl/product/983308/bose-quietcomfort-headphones-2nd-gen-wit.html": {
+  "ean": null,
+  "model": "895491-0200",
+  "brand": "Bose"
+ },
  "https://www.coolblue.nl/product/983309/bose-quietcomfort-headphones-2nd-gen-paars.html": {
   "ean": null,
   "model": "895491-0500",
@@ -4239,6 +4244,11 @@
   "model": null,
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-bass-bs2-lite-biale-15777470/": {
+  "ean": "6942521200412",
+  "model": null,
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-bass-bs2-lite-pomaranczowe-15880251/": {
   "ean": "6942521200450",
   "model": null,
@@ -4444,6 +4454,11 @@
   "model": "OW100B",
   "brand": "EarFun"
  },
+ "https://www.morele.net/sluchawki-earfun-tune-pro-czarne-hp220b-14627076/": {
+  "ean": "6974173980633",
+  "model": "HP220B",
+  "brand": "EarFun"
+ },
  "https://www.morele.net/sluchawki-economy-airpodss2-tws-biale-38340-600136224/": {
   "ean": "5904238733158",
   "model": null,
@@ -4463,6 +4478,11 @@
   "ean": "6925624202217",
   "model": null,
   "brand": "Hifiman"
+ },
+ "https://www.morele.net/sluchawki-hoco-w35-max-joy-srebrne-15054577/": {
+  "ean": "6942007612210",
+  "model": "W35M silver",
+  "brand": "Hoco"
  },
  "https://www.morele.net/sluchawki-huawei-freebuds-se-2-czarne-13847729/": {
   "ean": "6942103122101",
