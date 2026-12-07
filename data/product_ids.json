@@ -1289,6 +1289,11 @@
   "model": "JBLJR470NCWHT",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/956281/marshall-minor-iv-tw-zwart.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Marshall"
+ },
  "https://www.coolblue.nl/product/956282/marshall-motif-ii-tw-anc-zwart.html": {
   "ean": null,
   "model": null,
@@ -1884,6 +1889,11 @@
   "model": "JBLLIVEBEAM4SIL",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/979701/shokz-opendots-2-wit.html": {
+  "ean": null,
+  "model": "E320-ST-WT",
+  "brand": "Shokz"
+ },
  "https://www.coolblue.nl/product/979732/sony-1000x-the-collexion-zwart.html": {
   "ean": null,
   "model": "WH1000XXB.CE7",
@@ -2473,6 +2483,11 @@
   "ean": "4975769478505",
   "model": "HA-NP50T-C",
   "brand": "JVC"
+ },
+ "https://www.ldlc.com/fiche/PB00610274.html": {
+  "ean": "6974434222205",
+  "model": "A10600063",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00611418.html": {
   "ean": "3662427961738",
@@ -4197,6 +4212,11 @@
  "https://www.morele.net/sluchawki-apple-airpods-5-mkfw4zm-a-600465787/": {
   "ean": "195951379036",
   "model": "MKFW4ZM/A",
+  "brand": "Apple"
+ },
+ "https://www.morele.net/sluchawki-apple-airpods-max-2-grafitowe-mhwk4zm-a-15911565/": {
+  "ean": "195951039176",
+  "model": "MHWK4ZM-A",
   "brand": "Apple"
  },
  "https://www.morele.net/sluchawki-apple-airpods-pro-3-mfhp4zm-a-15519326/": {
