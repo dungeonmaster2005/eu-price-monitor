@@ -2259,6 +2259,11 @@
   "model": "890101-0120",
   "brand": "Bose"
  },
+ "https://www.coolblue.nl/product/988750/sonos-ace-ultra-agave.html": {
+  "ean": null,
+  "model": "ACEULWW1AGAV",
+  "brand": "Sonos"
+ },
  "https://www.coolblue.nl/product/988750/sonos-ace-ultra-blauw.html": {
   "ean": null,
   "model": "ACEULWW1AGAV",
@@ -2744,6 +2749,11 @@
   "model": "JBLTFLEX2GWHT",
   "brand": "JBL"
  },
+ "https://www.ldlc.com/fiche/PB00660261.html": {
+  "ean": "3666339231842",
+  "model": "GUBHK1P4TPP",
+  "brand": "GUESS"
+ },
  "https://www.ldlc.com/fiche/PB00660884.html": {
   "ean": "3544051899857",
   "model": "FOAHALNOMB0B800",
@@ -2758,6 +2768,11 @@
   "ean": "6975742431372",
   "model": "HP-77",
   "brand": "Inkax"
+ },
+ "https://www.ldlc.com/fiche/PB00663049.html": {
+  "ean": "0745883834730",
+  "model": "AUC005BTBL",
+  "brand": "Belkin"
  },
  "https://www.ldlc.com/fiche/PB00663246.html": {
   "ean": "3700460209865",
@@ -3357,6 +3372,11 @@
  "https://www.ldlc.com/fiche/PB00747500.html": {
   "ean": "6974434228764",
   "model": "A10600163",
+  "brand": "Nothing"
+ },
+ "https://www.ldlc.com/fiche/PB00747501.html": {
+  "ean": "6974434228757",
+  "model": "A10600164",
   "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00747502.html": {
@@ -4808,6 +4828,11 @@
   "ean": "6932169389099",
   "model": null,
   "brand": "Oppo"
+ },
+ "https://www.morele.net/sluchawki-panasonic-technics-eah-az100-niebieskie-eah-az100e-a-600877023/": {
+  "ean": "5025232985036",
+  "model": "EAH-AZ100E-A",
+  "brand": "Panasonic"
  },
  "https://www.morele.net/sluchawki-philips-tah3209bg-00-13293236/": {
   "ean": "4895229140622",
