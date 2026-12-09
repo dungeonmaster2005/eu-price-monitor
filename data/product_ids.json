@@ -819,6 +819,11 @@
   "model": "BHR08OLGL",
   "brand": "Xiaomi"
  },
+ "https://www.alternate.de/Yealink/BH74-Teams-mit-Ladestation-Headset/html/product/100126506": {
+  "ean": "6938818320390",
+  "model": "BH74 with Stand Teams USB-C/A",
+  "brand": "Yealink"
+ },
  "https://www.alternate.de/tonies/Bluetooth-Kopfhörer-Himmelblau/html/product/100146385": {
   "ean": "4251192149299",
   "model": null,
@@ -4834,6 +4839,11 @@
   "model": "EAH-AZ100E-A",
   "brand": "Panasonic"
  },
+ "https://www.morele.net/sluchawki-panasonic-technics-eah-az100-zlote-eah-az100e-n-600751595/": {
+  "ean": "5025232982790",
+  "model": "EAH-AZ100E-N",
+  "brand": "Panasonic"
+ },
  "https://www.morele.net/sluchawki-philips-tah3209bg-00-13293236/": {
   "ean": "4895229140622",
   "model": "TAH3209BG/00",
@@ -4888,6 +4898,11 @@
   "ean": "4895229139565",
   "model": "TAT2139BK/00",
   "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-pixel-buds-pro-2-hazel-ga05762-eu-14133733/": {
+  "ean": "840244604646",
+  "model": "GA05762-EU",
+  "brand": "Google"
  },
  "https://www.morele.net/sluchawki-pixel-buds-pro-2-porcelain-ga05760-eu-14133718/": {
   "ean": "840244604516",
