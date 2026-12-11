@@ -604,6 +604,11 @@
   "model": null,
   "brand": "Sony"
  },
+ "https://www.alternate.de/Sony/PlayStation-PULSE-Wireless-Headset-Midnight-Black-PC-READY-Gaming-Headset/html/product/100231449": {
+  "ean": "0711719072973",
+  "model": null,
+  "brand": "Sony"
+ },
  "https://www.alternate.de/Sony/WH-1000XM5-Kopfhörer/html/product/1850651": {
   "ean": "4548736132580",
   "model": "WH1000XM5B.CE7",
@@ -2074,6 +2079,11 @@
   "model": "JBLTBEAM3BLKEU",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/985295/sony-wh-ch535-zwart.html": {
+  "ean": null,
+  "model": "WHCH535B.CE7",
+  "brand": "Sony"
+ },
  "https://www.coolblue.nl/product/985301/sony-wh-ch735n-zwart.html": {
   "ean": null,
   "model": "WHCH735NB.CE7",
@@ -2289,6 +2299,41 @@
   "model": "MNEQ2ZM/A",
   "brand": "Beats by Dr. Dre"
  },
+ "https://www.ldlc.com/fiche/PB00247522.html": {
+  "ean": "9002761038798",
+  "model": "K92",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00247524.html": {
+  "ean": "9002761038781",
+  "model": "K72",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00247525.html": {
+  "ean": "9002761038774",
+  "model": "K52",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00247533.html": {
+  "ean": "9002761021219",
+  "model": "K702",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00247945.html": {
+  "ean": "9002761026733",
+  "model": "K240STUDIO",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00247949.html": {
+  "ean": "9002761021196",
+  "model": "K240MKII",
+  "brand": "AKG"
+ },
+ "https://www.ldlc.com/fiche/PB00278986.html": {
+  "ean": "9002761040715",
+  "model": "K371",
+  "brand": "AKG"
+ },
  "https://www.ldlc.com/fiche/PB00314932.html": {
   "ean": "5703120110431",
   "model": "IO-6 BLACK",
@@ -2493,6 +2538,11 @@
   "ean": "4975769478505",
   "model": "HA-NP50T-C",
   "brand": "JVC"
+ },
+ "https://www.ldlc.com/fiche/PB00610270.html": {
+  "ean": "6974434222182",
+  "model": "A10600062",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00610274.html": {
   "ean": "6974434222205",
@@ -3317,6 +3367,11 @@
  "https://www.ldlc.com/fiche/PB00741481.html": {
   "ean": "3614260030607",
   "model": "ALTHDBTKDRB",
+  "brand": "Akashi"
+ },
+ "https://www.ldlc.com/fiche/PB00741483.html": {
+  "ean": "3760179561296",
+  "model": "ALTCAQ104280",
   "brand": "Akashi"
  },
  "https://www.ldlc.com/fiche/PB00741930.html": {
@@ -4199,6 +4254,11 @@
   "model": "D1202G11",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-sleep-a30-zielone-d1301g61-15596575/": {
+  "ean": "0194644266035",
+  "model": "D1301G61",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-anker-soundcore-space-2-czarne-d1402g11-600407457/": {
   "ean": "194644306502",
   "model": "D1402G11",
@@ -4374,6 +4434,11 @@
   "model": "888507-0100",
   "brand": "Bose"
  },
+ "https://www.morele.net/sluchawki-bose-quietcomfort-sc-czarne-884367-0900-14204218/": {
+  "ean": "017817849791",
+  "model": "Bose QuietComfort Headset",
+  "brand": "Bose"
+ },
  "https://www.morele.net/sluchawki-bose-quietcomfort-ultra-czarne-880066-0100-13141221/": {
   "ean": "017817846172",
   "model": "880066-0100",
@@ -4437,6 +4502,11 @@
  "https://www.morele.net/sluchawki-creative-zen-hybrid-pro-czarne-51ef1040aa001-13185530/": {
   "ean": "5390660195723",
   "model": "51EF1040AA001",
+  "brand": "Creative"
+ },
+ "https://www.morele.net/sluchawki-creative-zen-hybrid-sxfi-jasnoszare-51ef1200aa000-14186562/": {
+  "ean": "5390660196249",
+  "model": "51EF1200AA000",
   "brand": "Creative"
  },
  "https://www.morele.net/sluchawki-dewalt-dxma190-2093-dwg-15495025/": {
