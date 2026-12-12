@@ -564,6 +564,11 @@
   "model": "RZ04-05170100-R3U1",
   "brand": "Razer"
  },
+ "https://www.alternate.de/Samsung/Galaxy-Buds-4-Kopfhörer/html/product/100191819": {
+  "ean": "8806097998600",
+  "model": "SM-R540NZKADBT",
+  "brand": "Samsung"
+ },
  "https://www.alternate.de/Samsung/Galaxy-Buds-4-Kopfhörer/html/product/100193913": {
   "ean": "8806097998570",
   "model": "SM-R540NZKAEUB",
@@ -1424,6 +1429,11 @@
   "model": "FP45330",
   "brand": "Bowers & Wilkins"
  },
+ "https://www.coolblue.nl/product/963646/bowers-wilkins-px7-s3-wit.html": {
+  "ean": null,
+  "model": "FP45357",
+  "brand": "Bowers & Wilkins"
+ },
  "https://www.coolblue.nl/product/964476/soundcore-space-one-roze.html": {
   "ean": null,
   "model": "A3035G51",
@@ -1482,6 +1492,11 @@
  "https://www.coolblue.nl/product/964894/jbl-soundgear-clips-zwart.html": {
   "ean": null,
   "model": "JBLSNDGEARCLBLK",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/964896/jbl-soundgear-clips-koper.html": {
+  "ean": null,
+  "model": "JBLSNDGEARCLCOP",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/964899/jbl-endurance-pace-zwart.html": {
@@ -1867,6 +1882,11 @@
  "https://www.coolblue.nl/product/979286/jbl-live-buds-4-zwart.html": {
   "ean": null,
   "model": "JBLLIVEBUDS4BLK",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/979287/jbl-live-buds-4-blauw.html": {
+  "ean": null,
+  "model": "JBLLIVEBUDS4BLU",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/979288/jbl-live-buds-4-champagne.html": {
@@ -3008,6 +3028,16 @@
   "ean": "3700460207588",
   "model": "M-215BTB",
   "brand": "Muse"
+ },
+ "https://www.ldlc.com/fiche/PB00691557.html": {
+  "ean": "6974434224223",
+  "model": "A11300003",
+  "brand": "Nothing"
+ },
+ "https://www.ldlc.com/fiche/PB00691559.html": {
+  "ean": "6974434224179",
+  "model": "A11300006",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00691573.html": {
   "ean": "1200130023088",
@@ -4369,6 +4399,11 @@
   "model": null,
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-bass-ep10-biale-15880247/": {
+  "ean": "6953156212923",
+  "model": null,
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-bass-ep10-czarne-600383546/": {
   "ean": "6953156212930",
   "model": null,
@@ -4824,6 +4859,11 @@
   "model": null,
   "brand": "Marshall"
  },
+ "https://www.morele.net/sluchawki-marshall-monitor-iii-anc-czarne-14211547/": {
+  "ean": "7340055401777",
+  "model": null,
+  "brand": "Marshall"
+ },
  "https://www.morele.net/sluchawki-moondrop-space-travel-2-biale-15475136/": {
   "ean": "6972585502566",
   "model": null,
@@ -5058,6 +5098,11 @@
   "ean": "8806097998389",
   "model": "SM-R540NZKAXEF",
   "brand": "Samsung"
+ },
+ "https://www.morele.net/sluchawki-sennheiser-accentum-open-czarne-15241551/": {
+  "ean": "4260752333245",
+  "model": null,
+  "brand": "Sennheiser"
  },
  "https://www.morele.net/sluchawki-sennheiser-momentum-4-biale-11867742/": {
   "ean": "4260752330459",
@@ -5378,6 +5423,11 @@
   "ean": "5904865534869",
   "model": "SXY70ANCWH",
   "brand": "NoName"
+ },
+ "https://www.morele.net/sluchawki-zound-motif-ii-czarne-1006450-13263952/": {
+  "ean": "7340055394840",
+  "model": null,
+  "brand": "Zound"
  },
  "https://www.morele.net/sluchawkiplatinetslim-style-szare-phb912ganc-14931680/": {
   "ean": "5907595461009",
