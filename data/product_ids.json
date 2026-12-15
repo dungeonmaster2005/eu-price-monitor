@@ -294,6 +294,11 @@
   "model": null,
   "brand": "Intenso"
  },
+ "https://www.alternate.de/Intenso/Buds-Pro-T500HAE-Headset/html/product/100066286": {
+  "ean": "4034303034598",
+  "model": null,
+  "brand": "Intenso"
+ },
  "https://www.alternate.de/Intenso/Buds-T300A-Kopfhörer/html/product/100008663": {
   "ean": "4034303032990",
   "model": null,
@@ -522,6 +527,11 @@
  "https://www.alternate.de/Razer/Barracuda-X-Chroma-Phantom-Green-Edition-Gaming-Headset/html/product/100137653": {
   "ean": "8887910060902",
   "model": "RZ04-05220300-R3M1",
+  "brand": "Razer"
+ },
+ "https://www.alternate.de/Razer/Barracuda-X-Gaming-Headset/html/product/1841146": {
+  "ean": "8886419379898",
+  "model": "RZ04-04430300-R3M1",
   "brand": "Razer"
  },
  "https://www.alternate.de/Razer/BlackShark-V2-HyperSpeed-Gaming-Headset/html/product/100144415": {
@@ -1509,6 +1519,11 @@
   "model": "JBLENDUPACEBLKG",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/965233/nothing-cmf-buds-2-grijs.html": {
+  "ean": null,
+  "model": "A10600098",
+  "brand": "Nothing Tech"
+ },
  "https://www.coolblue.nl/product/965463/shokz-openfit-2-zwart.html": {
   "ean": null,
   "model": "T921-ST-BK",
@@ -2112,6 +2127,11 @@
  "https://www.coolblue.nl/product/985301/sony-wh-ch735n-zwart.html": {
   "ean": null,
   "model": "WHCH735NB.CE7",
+  "brand": "Sony"
+ },
+ "https://www.coolblue.nl/product/985302/sony-wh-ch735n-wit.html": {
+  "ean": null,
+  "model": "WHCH735NW.CE7",
   "brand": "Sony"
  },
  "https://www.coolblue.nl/product/985303/sony-wh-ch735n-blauw.html": {
@@ -4274,6 +4294,11 @@
   "model": "D1204GB1",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-pro-niebieskie-d1203g31-600738605/": {
+  "ean": "0194644308025",
+  "model": "D1203G31",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-pro-rozowe-d1203g51-600738608/": {
   "ean": "0194644307998",
   "model": "D1203G51",
@@ -4454,6 +4479,11 @@
   "model": "A00085701123-00",
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-inspire-xh1-sound-by-bose-niebieskie-15886263/": {
+  "ean": "6953156212862",
+  "model": null,
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-blow-bte200-32-818-9553833/": {
   "ean": "5900804122883",
   "model": "32-818#",
@@ -4508,6 +4538,11 @@
   "ean": "0017817859516",
   "model": "890101-0400",
   "brand": "Bose"
+ },
+ "https://www.morele.net/sluchawki-cmf-buds-2a-ciemnoszare-a10600107-600585910/": {
+  "ean": "6974434225176",
+  "model": "A10600107",
+  "brand": "CMF"
  },
  "https://www.morele.net/sluchawki-cmf-buds-clip-pro-ciemnoszare-a11200013-600585912/": {
   "ean": "6974434228832",
@@ -4809,6 +4844,11 @@
   "model": "JBLTFLEX2GBLK",
   "brand": "JBL"
  },
+ "https://www.morele.net/sluchawki-jbl-vibe-flex-2-rozowe-jblvflex2pik-600077072/": {
+  "ean": "1200130015236",
+  "model": "JBLVFLEX2PIK",
+  "brand": "JBL"
+ },
  "https://www.morele.net/sluchawki-jbl-wave-buds-2-czarna-jblwbuds2blk-14405993/": {
   "ean": "1200130015373",
   "model": "JBLWBUDS2BLK",
@@ -4944,6 +4984,11 @@
   "model": "RC045443",
   "brand": "OneOdio"
  },
+ "https://www.morele.net/sluchawki-oneplus-buds-pro-4-szare-600816639/": {
+  "ean": "6921815632344",
+  "model": null,
+  "brand": "OnePlus"
+ },
  "https://www.morele.net/sluchawki-oneplus-nord-buds-4-pro-czarne-opnb4pblk-16219414/": {
   "ean": "6921815631309",
   "model": "OPNB4PBLK",
@@ -4956,6 +5001,11 @@
  },
  "https://www.morele.net/sluchawki-oppo-enco-air5s-czarne-600459206/": {
   "ean": "6932169389099",
+  "model": null,
+  "brand": "Oppo"
+ },
+ "https://www.morele.net/sluchawki-oppo-enco-buds3-biale-15841931/": {
+  "ean": "6932169375542",
   "model": null,
   "brand": "Oppo"
  },
@@ -5438,6 +5488,11 @@
   "ean": "5904865534869",
   "model": "SXY70ANCWH",
   "brand": "NoName"
+ },
+ "https://www.morele.net/sluchawki-yealink-bh74-stand-czarne-14470632/": {
+  "ean": "6938818320390",
+  "model": null,
+  "brand": "Yealink"
  },
  "https://www.morele.net/sluchawki-zound-motif-ii-czarne-1006450-13263952/": {
   "ean": "7340055394840",
