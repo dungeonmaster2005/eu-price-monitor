@@ -126,7 +126,7 @@
   "count_today": 0,
   "usual_count": 96,
   "stale": true,
-  "reason": "listing incomplete (listing page 1 blocked: https://www.planeo.cz/bezdratova-sluchatka: HTTP 403); no products collected",
+  "reason": "no products collected",
   "recent_counts": [
    96,
    96,

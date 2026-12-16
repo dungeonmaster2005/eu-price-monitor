@@ -439,6 +439,11 @@
   "model": "981-001213",
   "brand": "Logitech"
  },
+ "https://www.alternate.de/Logitech/Zone-Vibe-Wireless-Headset/html/product/100146427": {
+  "ean": "5099206103375",
+  "model": "981-001157",
+  "brand": "Logitech"
+ },
  "https://www.alternate.de/Medion/Life-HE-1-Kids-Bluetooth-Kinderkopfhörer/html/product/100225741": {
   "ean": "4061275250046",
   "model": null,
@@ -985,6 +990,11 @@
   "brand": "Bose"
  },
  "https://www.coolblue.nl/product/936374/sennheiser-accentum-wireless-zwart.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
+ "https://www.coolblue.nl/product/936375/sennheiser-accentum-wireless-wit.html": {
   "ean": null,
   "model": null,
   "brand": "Sennheiser"
@@ -2124,6 +2134,11 @@
   "model": "JBLTBEAM3BLKEU",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/984498/jbl-tune-beam-3-wit.html": {
+  "ean": null,
+  "model": "JBLTBEAM3WHTEU",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/985295/sony-wh-ch535-zwart.html": {
   "ean": null,
   "model": "WHCH535B.CE7",
@@ -3106,7 +3121,7 @@
  },
  "https://www.ldlc.com/fiche/PB00692198.html": {
   "ean": "7340055408479",
-  "model": null,
+  "model": "MRS08479",
   "brand": "MARSHALL"
  },
  "https://www.ldlc.com/fiche/PB00699157.html": {
@@ -3399,6 +3414,16 @@
   "model": "A11300038",
   "brand": "Nothing"
  },
+ "https://www.ldlc.com/fiche/PB00729259.html": {
+  "ean": "6974434227453",
+  "model": "A11300028",
+  "brand": "Nothing"
+ },
+ "https://www.ldlc.com/fiche/PB00729260.html": {
+  "ean": "6974434227446",
+  "model": "A11300029",
+  "brand": "Nothing"
+ },
  "https://www.ldlc.com/fiche/PB00732435.html": {
   "ean": "0195951039176",
   "model": "MHWK4ZM/A",
@@ -3683,6 +3708,11 @@
   "ean": "3614260032847",
   "model": "ALTHDANCALWH",
   "brand": "Akashi"
+ },
+ "https://www.ldlc.com/fiche/PB00757004.html": {
+  "ean": "6974434229471",
+  "model": "A11300048",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00757005.html": {
   "ean": "6974434229464",
@@ -4309,6 +4339,11 @@
   "model": "A3957G11",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-pro-biale-d1203g21-600407523/": {
+  "ean": "194644308018",
+  "model": "D1203G21",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-pro-czarne-d1203g11-600407521/": {
   "ean": "194644308032",
   "model": "D1203G11",
@@ -4540,6 +4575,11 @@
   "brand": "Bose"
  },
  "https://www.morele.net/sluchawki-bose-quietcomfort-earbuds-2-czarne-888507-0100-14406344/": {
+  "ean": "4049531251105",
+  "model": "888507-0100",
+  "brand": "Bose"
+ },
+ "https://www.morele.net/sluchawki-bose-quietcomfort-earbuds-czarne-888507-0100-14406344/": {
   "ean": "4049531251105",
   "model": "888507-0100",
   "brand": "Bose"
