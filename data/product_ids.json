@@ -1014,6 +1014,11 @@
   "model": null,
   "brand": "Sennheiser"
  },
+ "https://www.coolblue.nl/product/943646/sennheiser-accentum-plus-zwart.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.coolblue.nl/product/944483/sennheiser-momentum-true-wireless-4-zwart.html": {
   "ean": null,
   "model": null,
@@ -2479,6 +2484,11 @@
   "model": "HA-S36W-W-U",
   "brand": "JVC"
  },
+ "https://www.ldlc.com/fiche/PB00548243.html": {
+  "ean": "0745883834723",
+  "model": "AUC005BTBK",
+  "brand": "Belkin"
+ },
  "https://www.ldlc.com/fiche/PB00548462.html": {
   "ean": "0745883849123",
   "model": "AUC009BTBLK",
@@ -2739,6 +2749,11 @@
   "model": "AVZE061",
   "brand": "Avizar"
  },
+ "https://www.ldlc.com/fiche/PB00654145.html": {
+  "ean": "3666339220860",
+  "model": "BR0860",
+  "brand": "GUESS"
+ },
  "https://www.ldlc.com/fiche/PB00654235.html": {
   "ean": "4010118004575",
   "model": null,
@@ -2873,6 +2888,11 @@
   "ean": "6975742431372",
   "model": "HP-77",
   "brand": "Inkax"
+ },
+ "https://www.ldlc.com/fiche/PB00662283.html": {
+  "ean": "3571211531401",
+  "model": "FPYCASQANCIMMERSIONB",
+  "brand": "Force"
  },
  "https://www.ldlc.com/fiche/PB00663049.html": {
   "ean": "0745883834730",
@@ -3189,6 +3209,11 @@
   "model": "HA-EC75T-V-U",
   "brand": "JVC"
  },
+ "https://www.ldlc.com/fiche/PB00708297.html": {
+  "ean": "6974434226784",
+  "model": "A10600121",
+  "brand": "Nothing"
+ },
  "https://www.ldlc.com/fiche/PB00708298.html": {
   "ean": "6974434226791",
   "model": "A10600125",
@@ -3368,6 +3393,11 @@
   "ean": "3322102085707",
   "model": "PRELUDE 3 PREMIUM",
   "brand": "CGV"
+ },
+ "https://www.ldlc.com/fiche/PB00729258.html": {
+  "ean": "6974434227569",
+  "model": "A11300038",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00732435.html": {
   "ean": "0195951039176",
@@ -3653,6 +3683,11 @@
   "ean": "3614260032847",
   "model": "ALTHDANCALWH",
   "brand": "Akashi"
+ },
+ "https://www.ldlc.com/fiche/PB00757005.html": {
+  "ean": "6974434229464",
+  "model": "A11300047",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00760804.html": {
   "ean": "8718819370772",
@@ -4914,6 +4949,11 @@
   "model": null,
   "brand": "Marshall"
  },
+ "https://www.morele.net/sluchawki-marshall-motif-ii-czarne-1006450-13263952/": {
+  "ean": "7340055394840",
+  "model": null,
+  "brand": "Marshall"
+ },
  "https://www.morele.net/sluchawki-moondrop-space-travel-2-biale-15475136/": {
   "ean": "6972585502566",
   "model": null,
@@ -4983,6 +5023,11 @@
   "ean": "6974028140380",
   "model": "RC045443",
   "brand": "OneOdio"
+ },
+ "https://www.morele.net/sluchawki-oneplus-buds-4-czarne-opb4blk-600407654/": {
+  "ean": "6932169367004",
+  "model": "OPB4BLK",
+  "brand": "OnePlus"
  },
  "https://www.morele.net/sluchawki-oneplus-buds-pro-4-szare-600816639/": {
   "ean": "6921815632344",
