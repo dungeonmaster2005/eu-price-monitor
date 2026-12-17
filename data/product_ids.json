@@ -2144,6 +2144,11 @@
   "model": "WHCH535B.CE7",
   "brand": "Sony"
  },
+ "https://www.coolblue.nl/product/985297/sony-wh-ch535-blauw.html": {
+  "ean": null,
+  "model": "WHCH535L.CE7",
+  "brand": "Sony"
+ },
  "https://www.coolblue.nl/product/985301/sony-wh-ch735n-zwart.html": {
   "ean": null,
   "model": "WHCH735NB.CE7",
@@ -2252,6 +2257,11 @@
  "https://www.coolblue.nl/product/986822/nothing-headphone-1-pro-wit.html": {
   "ean": null,
   "model": "A11300047",
+  "brand": "Nothing Tech"
+ },
+ "https://www.coolblue.nl/product/986823/nothing-headphone-1-pro-zwart.html": {
+  "ean": null,
+  "model": "A11300048",
   "brand": "Nothing Tech"
  },
  "https://www.coolblue.nl/product/986871/sennheiser-momentum-5-lavender.html": {
@@ -2884,6 +2894,11 @@
   "model": "JBLTFLEX2GWHT",
   "brand": "JBL"
  },
+ "https://www.ldlc.com/fiche/PB00660150.html": {
+  "ean": "3666339231835",
+  "model": "GUBHK1P4TPW",
+  "brand": "GUESS"
+ },
  "https://www.ldlc.com/fiche/PB00660261.html": {
   "ean": "3666339231842",
   "model": "GUBHK1P4TPP",
@@ -3148,6 +3163,11 @@
   "ean": "3700460208165",
   "model": "M-278FB",
   "brand": "Muse"
+ },
+ "https://www.ldlc.com/fiche/PB00700822.html": {
+  "ean": "5902983626046",
+  "model": "AGDAOHUS100031",
+  "brand": "Forever"
  },
  "https://www.ldlc.com/fiche/PB00700864.html": {
   "ean": "5902983626053",
@@ -4339,6 +4359,11 @@
   "model": "A3957G11",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-niebieskie-a3957g31-14850615/": {
+  "ean": "194644293482",
+  "model": "A3957G31",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-anker-soundcore-liberty-5-pro-biale-d1203g21-600407523/": {
   "ean": "194644308018",
   "model": "D1203G21",
@@ -5179,6 +5204,11 @@
   "model": "8G7T7AA",
   "brand": "Poly"
  },
+ "https://www.morele.net/sluchawki-powerlocus-bobo-cat-ears-kids-fioletowe-14389831/": {
+  "ean": "5060726255615",
+  "model": "48197-0",
+  "brand": "PowerLocus"
+ },
  "https://www.morele.net/sluchawki-powerlocus-bobo-cat-ears-kids-rozowe-14853611/": {
   "ean": "5060650752983",
   "model": null,
@@ -5271,6 +5301,11 @@
  },
  "https://www.morele.net/sluchawki-sennheiser-momentum-4-grafitowe-13987650/": {
   "ean": "4260752332569",
+  "model": null,
+  "brand": "Sennheiser"
+ },
+ "https://www.morele.net/sluchawki-sennheiser-momentum-true-wireless-5-fioletowe-600561467/": {
+  "ean": "4260752333566",
   "model": null,
   "brand": "Sennheiser"
  },
