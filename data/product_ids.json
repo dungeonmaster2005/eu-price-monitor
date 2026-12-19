@@ -1314,6 +1314,11 @@
   "model": "JBLTBUDS2BLK",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/955391/jbl-tune-beam-2-ghost-zwart.html": {
+  "ean": null,
+  "model": "JBLTBEAM2GBLK",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/955398/jbl-tune-flex-2-ghost-wit.html": {
   "ean": null,
   "model": "JBLTFLEX2GWHT",
@@ -4544,6 +4549,11 @@
   "model": null,
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-bass-ep10-rozowe-a0010711-600406560/": {
+  "ean": "6942521201433",
+  "model": "A0010711",
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-bowie-e18-fioletowe-13232669/": {
   "ean": "6932172657239",
   "model": "BSU4885",
@@ -5187,6 +5197,11 @@
  "https://www.morele.net/sluchawki-philips-tat2139bk-00-13331014/": {
   "ean": "4895229139565",
   "model": "TAT2139BK/00",
+  "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-philips-tat2200-czarne-tat2200bk-00-600134768/": {
+  "ean": "4895229178120",
+  "model": "TAT2200BK/00",
   "brand": "Philips"
  },
  "https://www.morele.net/sluchawki-pixel-buds-pro-2-hazel-ga05762-eu-14133733/": {
