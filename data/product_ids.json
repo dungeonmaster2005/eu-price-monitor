@@ -3454,6 +3454,11 @@
   "model": "A11300029",
   "brand": "Nothing"
  },
+ "https://www.ldlc.com/fiche/PB00729261.html": {
+  "ean": "6974434227439",
+  "model": "A11300030",
+  "brand": "Nothing"
+ },
  "https://www.ldlc.com/fiche/PB00732435.html": {
   "ean": "0195951039176",
   "model": "MHWK4ZM/A",
@@ -4509,6 +4514,11 @@
   "model": "A0102401",
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-bass-bc1-rozowe-15896162/": {
+  "ean": "6932172695958",
+  "model": null,
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-bass-bp1-pro-biale-a0010505-15782015/": {
   "ean": "6932172694975",
   "model": "A0010505",
@@ -4887,6 +4897,11 @@
  "https://www.morele.net/sluchawki-jbl-tune-680nc-czarne-jblt680ncblk-15794801/": {
   "ean": "1200130030444",
   "model": "JBLT680NCBLK",
+  "brand": "JBL"
+ },
+ "https://www.morele.net/sluchawki-jbl-tune-720-t720btjblblk-13093470/": {
+  "ean": "6925281967061",
+  "model": "JBLT720BTBLK",
   "brand": "JBL"
  },
  "https://www.morele.net/sluchawki-jbl-tune-730bt-bezowe-jblt730btbeg-15700746/": {
