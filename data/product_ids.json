@@ -2134,6 +2134,11 @@
   "model": "ACEULWW1BLK",
   "brand": "Sonos"
  },
+ "https://www.coolblue.nl/product/984493/jbl-tune-buds-3-zwart.html": {
+  "ean": null,
+  "model": "JBLTBUDS3BLKEU",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/984495/jbl-tune-flex-3-zwart.html": {
   "ean": null,
   "model": "JBLTFLEX3BLKEU",
@@ -2147,6 +2152,11 @@
  "https://www.coolblue.nl/product/984498/jbl-tune-beam-3-wit.html": {
   "ean": null,
   "model": "JBLTBEAM3WHTEU",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/984502/jbl-wave-flex-3-zwart.html": {
+  "ean": null,
+  "model": "JBLWFLEX3BLKEU",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/985295/sony-wh-ch535-zwart.html": {
@@ -2312,6 +2322,11 @@
  "https://www.coolblue.nl/product/987271/anker-soundcore-space-2-pro-zwart.html": {
   "ean": null,
   "model": "D1406G11",
+  "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/987287/anker-soundcore-space-2-pro-wit.html": {
+  "ean": null,
+  "model": "D1406G21",
   "brand": "Soundcore by Anker"
  },
  "https://www.coolblue.nl/product/987288/anker-soundcore-space-2-pro-grijs.html": {
@@ -2639,9 +2654,19 @@
   "model": "A10600062",
   "brand": "Nothing"
  },
+ "https://www.ldlc.com/fiche/PB00610273.html": {
+  "ean": "6974434222212",
+  "model": "A10600065",
+  "brand": "Nothing"
+ },
  "https://www.ldlc.com/fiche/PB00610274.html": {
   "ean": "6974434222205",
   "model": "A10600063",
+  "brand": "Nothing"
+ },
+ "https://www.ldlc.com/fiche/PB00610275.html": {
+  "ean": "6974434222199",
+  "model": "A10600064",
   "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00611418.html": {
@@ -3548,6 +3573,11 @@
   "ean": "7340055407373",
   "model": "MRS07373",
   "brand": "MARSHALL"
+ },
+ "https://www.ldlc.com/fiche/PB00745793.html": {
+  "ean": "6974434228122",
+  "model": "B182",
+  "brand": "Nothing"
  },
  "https://www.ldlc.com/fiche/PB00745807.html": {
   "ean": "1200130038358",
@@ -4979,6 +5009,11 @@
   "model": "JBLVFLEX2PIK",
   "brand": "JBL"
  },
+ "https://www.morele.net/sluchawki-jbl-wave-beam-czarne-13245777/": {
+  "ean": "6925281947100",
+  "model": "JBLWBEAMBLK",
+  "brand": "JBL"
+ },
  "https://www.morele.net/sluchawki-jbl-wave-buds-2-czarna-jblwbuds2blk-14405993/": {
   "ean": "1200130015373",
   "model": "JBLWBUDS2BLK",
@@ -5067,6 +5102,11 @@
  "https://www.morele.net/sluchawki-nothing-buds-2-pro-czarne-15486786/": {
   "ean": "6974434222793",
   "model": "Ear Buds 2 pro",
+  "brand": "Nothing"
+ },
+ "https://www.morele.net/sluchawki-nothing-cmf-buds-2-jasnozielone-600733198/": {
+  "ean": "6974434225046",
+  "model": null,
   "brand": "Nothing"
  },
  "https://www.morele.net/sluchawki-nothing-cmf-buds-2-plus-jasnoszare-600170927/": {
@@ -5358,6 +5398,11 @@
   "ean": "4260752332170",
   "model": null,
   "brand": "Sennheiser"
+ },
+ "https://www.morele.net/sluchawki-shokz-openfit-air-biale-t511-st-wt-13331108/": {
+  "ean": "810092678670",
+  "model": "T511-ST-WT",
+  "brand": "Shokz"
  },
  "https://www.morele.net/sluchawki-shokz-openrun-pro-2-czarne-s820-st-bk-14504312/": {
   "ean": "810092678922",
