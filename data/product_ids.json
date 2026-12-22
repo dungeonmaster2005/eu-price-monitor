@@ -159,6 +159,11 @@
   "model": "PRO-HS-W-DEAM",
   "brand": "Dell"
  },
+ "https://www.alternate.de/Dell/Alienware-Tri-Mode-Wireless-AW725H-Dark-Side-of-the-Moon-Gaming-Headset/html/product/100208536": {
+  "ean": "5397184004661",
+  "model": "AW725H-G-DEAM",
+  "brand": "Dell"
+ },
  "https://www.alternate.de/Dell/WL3024-Headset/html/product/100035009": {
   "ean": "5397184820391",
   "model": "WL3024-DWW",
@@ -364,6 +369,11 @@
   "model": "20797-999-889",
   "brand": "Jabra"
  },
+ "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100186200": {
+  "ean": "5706991035100",
+  "model": "37599-999-989",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100188203": {
   "ean": "5706991035056",
   "model": "37599-989-989",
@@ -428,6 +438,11 @@
   "ean": "4002888732031",
   "model": null,
   "brand": "Lindy"
+ },
+ "https://www.alternate.de/Logitech-Gaming/G435-LIGHTSPEED-Gaming-Headset/html/product/1782301": {
+  "ean": "5099206095007",
+  "model": "981-001050",
+  "brand": "Logitech Gaming"
  },
  "https://www.alternate.de/Logitech-Gaming/G435-LIGHTSPEED-Gaming-Headset/html/product/1782307": {
   "ean": "5099206097490",
@@ -534,9 +549,19 @@
   "model": "RZ04-05220300-R3M1",
   "brand": "Razer"
  },
+ "https://www.alternate.de/Razer/Barracuda-X-Gaming-Headset/html/product/1841144": {
+  "ean": "8886419379850",
+  "model": "RZ04-04430100-R3M1",
+  "brand": "Razer"
+ },
  "https://www.alternate.de/Razer/Barracuda-X-Gaming-Headset/html/product/1841146": {
   "ean": "8886419379898",
   "model": "RZ04-04430300-R3M1",
+  "brand": "Razer"
+ },
+ "https://www.alternate.de/Razer/BlackShark-V2-HyperSpeed-Gaming-Headset/html/product/100011887": {
+  "ean": "8886419378235",
+  "model": "RZ04-04960100-R3M1",
   "brand": "Razer"
  },
  "https://www.alternate.de/Razer/BlackShark-V2-HyperSpeed-Gaming-Headset/html/product/100144415": {
@@ -559,9 +584,19 @@
   "model": "RZ04-04530600-R3G1",
   "brand": "Razer"
  },
+ "https://www.alternate.de/Razer/BlackShark-V3-Gaming-Headset/html/product/100145939": {
+  "ean": "8887910061275",
+  "model": "RZ04-05410100-R3M1",
+  "brand": "Razer"
+ },
  "https://www.alternate.de/Razer/BlackShark-V3-Pro-Counter-Strike-2-Edition-Gaming-Headset/html/product/100166616": {
   "ean": "8887910061657",
   "model": "RZ04-05400800-R3M1",
+  "brand": "Razer"
+ },
+ "https://www.alternate.de/Razer/BlackShark-V3-Pro-Gaming-Headset/html/product/100145937": {
+  "ean": "8887910061152",
+  "model": "RZ04-05400100-R3M1",
   "brand": "Razer"
  },
  "https://www.alternate.de/Razer/BlackShark-V3-for-PlayStation-Gaming-Headset/html/product/100145958": {
@@ -582,6 +617,11 @@
  "https://www.alternate.de/Samsung/Galaxy-Buds-4-Kopfhörer/html/product/100191819": {
   "ean": "8806097998600",
   "model": "SM-R540NZKADBT",
+  "brand": "Samsung"
+ },
+ "https://www.alternate.de/Samsung/Galaxy-Buds-4-Kopfhörer/html/product/100191820": {
+  "ean": "8806097998211",
+  "model": "SM-R540NZWADBT",
   "brand": "Samsung"
  },
  "https://www.alternate.de/Samsung/Galaxy-Buds-4-Kopfhörer/html/product/100193913": {
