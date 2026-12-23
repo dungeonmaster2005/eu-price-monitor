@@ -844,6 +844,11 @@
   "model": null,
   "brand": "SteelSeries"
  },
+ "https://www.alternate.de/SteelSeries/Arctis-Nova-Pro-Wireless-Gaming-Headset/html/product/1840322": {
+  "ean": "5707119041058",
+  "model": null,
+  "brand": "SteelSeries"
+ },
  "https://www.alternate.de/SteelSeries/Arctis-Nova-Pro-Wireless-X-Generalüberholt-Gaming-Headset/html/product/100193161": {
   "ean": null,
   "model": null,
@@ -1724,6 +1729,11 @@
   "model": "A10600125",
   "brand": "Nothing Tech"
  },
+ "https://www.coolblue.nl/product/972170/jbl-tune-780nc-goud.html": {
+  "ean": null,
+  "model": "JBLT780NCBEG",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/972171/jbl-tune-780nc-zwart.html": {
   "ean": null,
   "model": "JBLT780NCBLK",
@@ -2184,6 +2194,11 @@
   "model": "JBLTFLEX3BLKEU",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/984496/jbl-tune-flex-3-wit.html": {
+  "ean": null,
+  "model": "JBLTFLEX3WHTEU",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/984497/jbl-tune-beam-3-zwart.html": {
   "ean": null,
   "model": "JBLTBEAM3BLKEU",
@@ -2428,6 +2443,11 @@
   "ean": null,
   "model": "MKU14ZM/A",
   "brand": "Apple"
+ },
+ "https://www.coolblue.nl/product/989898/bose-quietcomfort-ultra-headphones-2e-gen-mintgroen.html": {
+  "ean": null,
+  "model": "895491-0400",
+  "brand": "Bose"
  },
  "https://www.ldlc.com/fiche/PB00234265.html": {
   "ean": "0190198084408",
@@ -4774,6 +4794,11 @@
   "model": "51EF1220AA000",
   "brand": "Creative"
  },
+ "https://www.morele.net/sluchawki-creative-zen-hybrid-pro-classic-czarne-51ef1040aa001-13185530/": {
+  "ean": "5390660195723",
+  "model": "51EF1040AA001",
+  "brand": "Creative"
+ },
  "https://www.morele.net/sluchawki-creative-zen-hybrid-pro-czarne-51ef1040aa001-13185530/": {
   "ean": "5390660195723",
   "model": "51EF1040AA001",
@@ -4908,6 +4933,11 @@
   "ean": "4894947019234",
   "model": null,
   "brand": "Infinix"
+ },
+ "https://www.morele.net/sluchawki-jbl-junior-320bt-zielone-jbljr320btgrn-14466648/": {
+  "ean": "1200130015816",
+  "model": "JBLJR320BTGRN",
+  "brand": "JBL"
  },
  "https://www.morele.net/sluchawki-jbl-tune-135bt-biale-jblt135btwht-15824885/": {
   "ean": "1200130026010",
