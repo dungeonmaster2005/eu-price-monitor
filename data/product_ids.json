@@ -2529,6 +2529,11 @@
   "model": "P15-BK",
   "brand": "Avizar"
  },
+ "https://www.ldlc.com/fiche/PB00315932.html": {
+  "ean": "3662427191494",
+  "model": "HF-BT-BK-FAFA",
+  "brand": "Avizar"
+ },
  "https://www.ldlc.com/fiche/PB00336044.html": {
   "ean": "3662427437721",
   "model": "KASK-DPP-MINOU",
@@ -4979,6 +4984,11 @@
   "model": "JBLT530BTMOSEU",
   "brand": "JBL"
  },
+ "https://www.morele.net/sluchawki-jbl-tune-530bt-biale-jblt530btwhteu-15636722/": {
+  "ean": "1200130029974",
+  "model": "JBLT530BTWHTEU",
+  "brand": "JBL"
+ },
  "https://www.morele.net/sluchawki-jbl-tune-530bt-czarne-jblt530btblkeu-15705289/": {
   "ean": "1200130029967",
   "model": "JBLT530BTBLKEU",
@@ -5079,6 +5089,11 @@
   "model": "JBLVFLEX2PIK",
   "brand": "JBL"
  },
+ "https://www.morele.net/sluchawki-jbl-wave-beam-2-czarne-jblwbeam2blk-15372995/": {
+  "ean": "1200130015250",
+  "model": "JBLWBEAM2BLK",
+  "brand": "JBL"
+ },
  "https://www.morele.net/sluchawki-jbl-wave-beam-czarne-13245777/": {
   "ean": "6925281947100",
   "model": "JBLWBEAMBLK",
@@ -5093,6 +5108,11 @@
   "ean": "812887019705",
   "model": "IEUEBGAIRSPRTRTEL124",
   "brand": "JLab Audio"
+ },
+ "https://www.morele.net/sluchawki-lenovo-wireless-2000-czarne-gxd1w20502-600868582/": {
+  "ean": "195892146278",
+  "model": "GXD1W20502",
+  "brand": "Lenovo"
  },
  "https://www.morele.net/sluchawki-lenovo-wireless-stereo-headset-4xd1q30302-14173044/": {
   "ean": "195892104292",
