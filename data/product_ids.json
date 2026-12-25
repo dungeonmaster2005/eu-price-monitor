@@ -209,6 +209,11 @@
   "model": null,
   "brand": "EPOS"
  },
+ "https://www.alternate.de/EPOS/IMPACT-1061-ANC-Headset/html/product/100079494": {
+  "ean": "5714708009337",
+  "model": null,
+  "brand": "EPOS"
+ },
  "https://www.alternate.de/EPOS/IMPACT-1061T-ANC-Headset/html/product/100079511": {
   "ean": "5714708009757",
   "model": null,
@@ -372,6 +377,11 @@
  "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100186200": {
   "ean": "5706991035100",
   "model": "37599-999-989",
+  "brand": "Jabra"
+ },
+ "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100186941": {
+  "ean": "5706991035094",
+  "model": "37599-999-899",
   "brand": "Jabra"
  },
  "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100188203": {
