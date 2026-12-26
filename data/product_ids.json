@@ -609,6 +609,11 @@
   "model": "RZ04-05400100-R3M1",
   "brand": "Razer"
  },
+ "https://www.alternate.de/Razer/BlackShark-V3-Pro-Gaming-Headset/html/product/100145938": {
+  "ean": "8887910061176",
+  "model": "RZ04-05400200-R3M1",
+  "brand": "Razer"
+ },
  "https://www.alternate.de/Razer/BlackShark-V3-for-PlayStation-Gaming-Headset/html/product/100145958": {
   "ean": "8887910061701",
   "model": "RZ04-05410300-R3G1",
@@ -4684,6 +4689,11 @@
   "model": null,
   "brand": "Baseus"
  },
+ "https://www.morele.net/sluchawki-baseus-bowie-mc1-pro-ows-biale-15843480/": {
+  "ean": "6932172694883",
+  "model": null,
+  "brand": "Baseus"
+ },
  "https://www.morele.net/sluchawki-baseus-bowie-mc1-pro-ows-czarne-15719682/": {
   "ean": "6932172694920",
   "model": null,
@@ -5587,6 +5597,11 @@
  "https://www.morele.net/sluchawki-sony-wh-ch720-rozowe-whch720np-ce7-14946312/": {
   "ean": "4548736166554",
   "model": "WHCH720NP.CE7",
+  "brand": "Sony"
+ },
+ "https://www.morele.net/sluchawki-sony-wh-ch730n-czarne-whch730nb-ce7-600503929/": {
+  "ean": "4548736179721",
+  "model": "WHCH730NB.CE7",
   "brand": "Sony"
  },
  "https://www.morele.net/sluchawki-sony-whch720-biale-whch720nw-ce7-12805158/": {
