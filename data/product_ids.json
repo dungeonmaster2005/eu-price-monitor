@@ -279,6 +279,11 @@
   "model": "9T9J4AA#AC3",
   "brand": "HP"
  },
+ "https://www.alternate.de/HP/Poly-Voyager-Surround-80-UC-USB-C-Headset-plus-USB-C-A-Adapter/html/product/100216596": {
+  "ean": "0196786453328",
+  "model": "8G7T9AA",
+  "brand": "HP"
+ },
  "https://www.alternate.de/Huawei/FreeClip-Kopfhörer/html/product/100034674": {
   "ean": "6942103112225",
   "model": null,
@@ -367,6 +372,16 @@
  "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876676": {
   "ean": "5706991026566",
   "model": "20797-999-899",
+  "brand": "Jabra"
+ },
+ "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876684": {
+  "ean": "5706991026610",
+  "model": "20797-989-889",
+  "brand": "Jabra"
+ },
+ "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876685": {
+  "ean": "5706991026597",
+  "model": "20797-989-989",
   "brand": "Jabra"
  },
  "https://www.alternate.de/Jabra/Evolve2-Buds-Kopfhörer/html/product/1876686": {
@@ -1092,6 +1107,11 @@
  "https://www.coolblue.nl/product/944065/bose-ultra-open-earbuds-zwart.html": {
   "ean": null,
   "model": "881046-0010",
+  "brand": "Bose"
+ },
+ "https://www.coolblue.nl/product/944067/bose-ultra-open-earbuds-wit.html": {
+  "ean": null,
+  "model": "881046-0020",
   "brand": "Bose"
  },
  "https://www.coolblue.nl/product/944483/sennheiser-momentum-true-wireless-4-zwart.html": {
@@ -2173,6 +2193,11 @@
   "ean": null,
   "model": "WH1000XM6G.CE7",
   "brand": "Sony"
+ },
+ "https://www.coolblue.nl/product/983496/bose-quiet-comfort-earbuds-mauve.html": {
+  "ean": null,
+  "model": "888507-0120",
+  "brand": "Bose"
  },
  "https://www.coolblue.nl/product/983945/huawei-freeclip-2s-blauw.html": {
   "ean": null,
@@ -3929,6 +3954,16 @@
   "model": "MKU14ZM/A",
   "brand": "Apple"
  },
+ "https://www.ldlc.com/fiche/PB00771060.html": {
+  "ean": "4961310165659",
+  "model": "ATH-AL5NC",
+  "brand": "Audio-Technica"
+ },
+ "https://www.ldlc.com/fiche/PB00771061.html": {
+  "ean": "4961310166410",
+  "model": "ATH-M50XSTS-WL",
+  "brand": "Audio-Technica"
+ },
  "https://www.mironet.cz/aiwa-ebtw150wt-bila-bezdratova-sluchatka-mikrofon-bluetooth-50+dp1015458/": {
   "ean": null,
   "model": null,
@@ -5259,6 +5294,11 @@
   "model": "A11300008",
   "brand": "Nothing"
  },
+ "https://www.morele.net/sluchawki-nothing-ear-2024-biale-13246999/": {
+  "ean": "6974434222182",
+  "model": "S7835598",
+  "brand": "Nothing"
+ },
  "https://www.morele.net/sluchawki-nothing-ear-2024-czarne-13247000/": {
   "ean": "6974434222175",
   "model": "S7835597",
@@ -5288,6 +5328,11 @@
   "ean": "6921815631309",
   "model": "OPNB4PBLK",
   "brand": "OnePlus"
+ },
+ "https://www.morele.net/sluchawki-oppo-enco-air5-biale-600459209/": {
+  "ean": "6942675400270",
+  "model": null,
+  "brand": "Oppo"
  },
  "https://www.morele.net/sluchawki-oppo-enco-air5s-biale-600459205/": {
   "ean": "6932169389082",
