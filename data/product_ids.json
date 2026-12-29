@@ -249,6 +249,11 @@
   "model": "AUHEAD-1ZW-WW1",
   "brand": "Fairphone"
  },
+ "https://www.alternate.de/Fractal-Design/Scape-Dark-Gaming-Headset/html/product/100096299": {
+  "ean": "7340172707950",
+  "model": "FD-HS-SCA1-01",
+  "brand": "Fractal Design"
+ },
  "https://www.alternate.de/Fractal-Design/Scape-Light-Gaming-Headset/html/product/100096302": {
   "ean": "7340172707967",
   "model": "FD-HS-SCA1-02",
@@ -612,6 +617,11 @@
  "https://www.alternate.de/Razer/BlackShark-V3-Gaming-Headset/html/product/100145939": {
   "ean": "8887910061275",
   "model": "RZ04-05410100-R3M1",
+  "brand": "Razer"
+ },
+ "https://www.alternate.de/Razer/BlackShark-V3-Gaming-Headset/html/product/100145942": {
+  "ean": "8887910061442",
+  "model": "RZ04-05410400-R3M1",
   "brand": "Razer"
  },
  "https://www.alternate.de/Razer/BlackShark-V3-Pro-Counter-Strike-2-Edition-Gaming-Headset/html/product/100166616": {
@@ -984,6 +994,11 @@
   "model": null,
   "brand": "Sennheiser"
  },
+ "https://www.coolblue.nl/product/913212/audio-technica-ath-m20xbt.html": {
+  "ean": null,
+  "model": "ATH-M20XBT",
+  "brand": "Audio-Technica"
+ },
  "https://www.coolblue.nl/product/917585/bowers-wilkins-px8-zwart.html": {
   "ean": null,
   "model": "FP42951",
@@ -1139,6 +1154,11 @@
   "model": "JBLTOURPRO3LTT",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/945518/jbl-wave-flex-2-zwart.html": {
+  "ean": null,
+  "model": "JBLWFLEX2BLK",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/945534/jbl-wave-beam-2-zwart.html": {
   "ean": null,
   "model": "JBLWBEAM2BLK",
@@ -1219,6 +1239,11 @@
   "model": "ACEG1R21BLK",
   "brand": "Sonos"
  },
+ "https://www.coolblue.nl/product/948258/sennheiser-accentum-true-wireless-zwart.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.coolblue.nl/product/949833/bose-quietcomfort-headphones-sc.html": {
   "ean": null,
   "model": "884367-0900",
@@ -1243,6 +1268,11 @@
   "ean": null,
   "model": null,
   "brand": "JLAB"
+ },
+ "https://www.coolblue.nl/product/952358/google-pixel-buds-pro-2-grijs.html": {
+  "ean": null,
+  "model": "GA05762-EU",
+  "brand": "Google"
  },
  "https://www.coolblue.nl/product/952360/sony-wh-1000xm5-roze.html": {
   "ean": null,
@@ -1312,6 +1342,11 @@
  "https://www.coolblue.nl/product/952761/sony-wf-c510-zwart.html": {
   "ean": null,
   "model": "WFC510B.CE7",
+  "brand": "Sony"
+ },
+ "https://www.coolblue.nl/product/952763/sony-wf-c510-blauw.html": {
+  "ean": null,
+  "model": "WFC510L.CE7",
   "brand": "Sony"
  },
  "https://www.coolblue.nl/product/953322/soundcore-sport-x20-zwart.html": {
@@ -1393,6 +1428,11 @@
   "ean": null,
   "model": "JBLTBUDS2BLK",
   "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/955379/nothing-ear-open-wit.html": {
+  "ean": null,
+  "model": "A11200005",
+  "brand": "Nothing Tech"
  },
  "https://www.coolblue.nl/product/955391/jbl-tune-beam-2-ghost-zwart.html": {
   "ean": null,
@@ -1544,6 +1584,11 @@
   "model": "WH1000XM6S.CE7",
   "brand": "Sony"
  },
+ "https://www.coolblue.nl/product/963450/sennheiser-accentum-open-creme.html": {
+  "ean": null,
+  "model": null,
+  "brand": "Sennheiser"
+ },
  "https://www.coolblue.nl/product/963644/bowers-wilkins-px7-s3-zwart.html": {
   "ean": null,
   "model": "FP45330",
@@ -1604,9 +1649,19 @@
   "model": "JBLENDUPEAK4BLKG",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/964887/jbl-endurance-peak-4-paars.html": {
+  "ean": null,
+  "model": "JBLENDUPEAK4PUR",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/964888/jbl-endurance-peak-4-blauw.html": {
   "ean": null,
   "model": "JBLENDUPEAK4BLU",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/964891/jbl-sense-pro-grijs.html": {
+  "ean": null,
+  "model": "JBLSENSEPROGRY",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/964894/jbl-soundgear-clips-zwart.html": {
@@ -1764,6 +1819,11 @@
   "model": "A10600125",
   "brand": "Nothing Tech"
  },
+ "https://www.coolblue.nl/product/972167/jbl-tune-680nc-zwart.html": {
+  "ean": null,
+  "model": "JBLT680NCBLK",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/972170/jbl-tune-780nc-goud.html": {
   "ean": null,
   "model": "JBLT780NCBEG",
@@ -1772,6 +1832,21 @@
  "https://www.coolblue.nl/product/972171/jbl-tune-780nc-zwart.html": {
   "ean": null,
   "model": "JBLT780NCBLK",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/972172/jbl-tune-780nc-blauw.html": {
+  "ean": null,
+  "model": "JBLT780NCBLU",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/972174/jbl-tune-680nc-beige.html": {
+  "ean": null,
+  "model": "JBLT680NCBEG",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/972176/jbl-tune-530bt-goud.html": {
+  "ean": null,
+  "model": "JBLT530BTBEGEU",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/972177/jbl-tune-530bt-zwart.html": {
@@ -1823,6 +1898,11 @@
   "ean": null,
   "model": "T010-ST-WT",
   "brand": "Shokz"
+ },
+ "https://www.coolblue.nl/product/974897/huawei-freeclip-2-wit.html": {
+  "ean": null,
+  "model": "HU-FCLIP2-WTH",
+  "brand": "Huawei"
  },
  "https://www.coolblue.nl/product/975197/sony-wf-1000xm6-zwart.html": {
   "ean": null,
@@ -1974,6 +2054,11 @@
   "model": "JBLLIVE680NCBLK",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/979277/jbl-live-680nc-champagne.html": {
+  "ean": null,
+  "model": "JBLLIVE680NCCPG",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/979278/jbl-live-780nc-zwart.html": {
   "ean": null,
   "model": "JBLLIVE780NCBLK",
@@ -2049,9 +2134,19 @@
   "model": "JBLLIVEBEAM4SIL",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/979700/shokz-opendots-2-zwart.html": {
+  "ean": null,
+  "model": "E320-ST-BK",
+  "brand": "Shokz"
+ },
  "https://www.coolblue.nl/product/979701/shokz-opendots-2-wit.html": {
   "ean": null,
   "model": "E320-ST-WT",
+  "brand": "Shokz"
+ },
+ "https://www.coolblue.nl/product/979704/shokz-opendots-air-paars.html": {
+  "ean": null,
+  "model": "E210-ST-PR",
   "brand": "Shokz"
  },
  "https://www.coolblue.nl/product/979732/sony-1000x-the-collexion-zwart.html": {
@@ -2083,6 +2178,11 @@
   "ean": null,
   "model": "D1203G51",
   "brand": "Soundcore by Anker"
+ },
+ "https://www.coolblue.nl/product/979842/nothing-ear-open-blauw.html": {
+  "ean": null,
+  "model": "A11200009",
+  "brand": "Nothing Tech"
  },
  "https://www.coolblue.nl/product/979932/soundcore-liberty-5-pro-max-zwart.html": {
   "ean": null,
@@ -2209,6 +2309,11 @@
   "model": "T520-ST-IB",
   "brand": "Shokz"
  },
+ "https://www.coolblue.nl/product/984103/shokz-openfit-air-2-wit.html": {
+  "ean": null,
+  "model": "T520-ST-WT",
+  "brand": "Shokz"
+ },
  "https://www.coolblue.nl/product/984104/shokz-openfit-air-2-zwart.html": {
   "ean": null,
   "model": "T520-ST-BK",
@@ -2257,6 +2362,11 @@
  "https://www.coolblue.nl/product/984502/jbl-wave-flex-3-zwart.html": {
   "ean": null,
   "model": "JBLWFLEX3BLKEU",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/984504/jbl-wave-beam-3-zwart.html": {
+  "ean": null,
+  "model": "JBLWBEAM3BLKEU",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/985295/sony-wh-ch535-zwart.html": {
@@ -2353,6 +2463,11 @@
   "ean": null,
   "model": "MKFT4ZM/A",
   "brand": "Apple"
+ },
+ "https://www.coolblue.nl/product/986817/bose-sport-open-earbuds-groen.html": {
+  "ean": null,
+  "model": "901149-0030",
+  "brand": "Bose"
  },
  "https://www.coolblue.nl/product/986818/bose-ultra-open-earbuds-2e-gen-donkerrood.html": {
   "ean": null,
@@ -4634,6 +4749,11 @@
   "model": "MFHP4ZM-A",
   "brand": "Apple"
  },
+ "https://www.morele.net/sluchawki-apple-airpods-pro-gen-2-mqd83zm-a-11807757/": {
+  "ean": "0194253397472",
+  "model": "MQD83ZM/A",
+  "brand": "Apple"
+ },
  "https://www.morele.net/sluchawki-apple-airpods-pro-gen-2-mtjv3hn-a-16245249/": {
   "ean": "195949052521",
   "model": "MTJV3HN/A",
@@ -4742,6 +4862,11 @@
  "https://www.morele.net/sluchawki-baseus-eli-2i-fit-ows-czarne-15843493/": {
   "ean": "6932172696931",
   "model": null,
+  "brand": "Baseus"
+ },
+ "https://www.morele.net/sluchawki-baseus-eli-sport-1-biale-a00064400221-00-13968020/": {
+  "ean": "6932172648268",
+  "model": "A00064400221-00",
   "brand": "Baseus"
  },
  "https://www.morele.net/sluchawki-baseus-inspire-xh1-sound-by-bose-biale-a00085701233-00-15519009/": {
