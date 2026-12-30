@@ -1669,9 +1669,19 @@
   "model": "JBLSNDGEARCLBLK",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/964895/jbl-soundgear-clips-blauw.html": {
+  "ean": null,
+  "model": "JBLSNDGEARCLBLU",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/964896/jbl-soundgear-clips-koper.html": {
   "ean": null,
   "model": "JBLSNDGEARCLCOP",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/964897/jbl-soundgear-clips-roze.html": {
+  "ean": null,
+  "model": "JBLSNDGEARCLPUR",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/964899/jbl-endurance-pace-zwart.html": {
@@ -1852,6 +1862,11 @@
  "https://www.coolblue.nl/product/972177/jbl-tune-530bt-zwart.html": {
   "ean": null,
   "model": "JBLT530BTBLKEU",
+  "brand": "JBL"
+ },
+ "https://www.coolblue.nl/product/972178/jbl-tune-530bt-blauw.html": {
+  "ean": null,
+  "model": "JBLT530BTBLUEU",
   "brand": "JBL"
  },
  "https://www.coolblue.nl/product/972186/jbl-tune-730bt-zwart.html": {
@@ -4734,6 +4749,11 @@
   "model": "MKFT4ZM/A",
   "brand": "Apple"
  },
+ "https://www.morele.net/sluchawki-apple-airpods-5-mkfw4am-a-600733793/": {
+  "ean": "195951378886",
+  "model": "MKFW4AM/A",
+  "brand": "Apple"
+ },
  "https://www.morele.net/sluchawki-apple-airpods-5-mkfw4zm-a-600465787/": {
   "ean": "195951379036",
   "model": "MKFW4ZM/A",
@@ -5559,6 +5579,11 @@
   "model": "GA03201-DE",
   "brand": "Google"
  },
+ "https://www.morele.net/sluchawki-platinet-slim-style-szare-phb912ganc-14931680/": {
+  "ean": "5907595461009",
+  "model": "PHB912GANC",
+  "brand": "Platinet"
+ },
  "https://www.morele.net/sluchawki-poly-voyager-surround-85-uc-stand-czarne-8g7t7aa-13670757/": {
   "ean": "196786456633",
   "model": "8G7T7AA",
@@ -5823,6 +5848,11 @@
   "ean": "5025232966318",
   "model": "EAH-AZ100E-S",
   "brand": "Technics"
+ },
+ "https://www.morele.net/sluchawki-truthear-pure-1dd-3ba-15482350/": {
+  "ean": "6975462650206",
+  "model": null,
+  "brand": "Truthear"
  },
  "https://www.morele.net/sluchawki-truthhear-pure-1dd-3ba-15482350/": {
   "ean": "6975462650206",
