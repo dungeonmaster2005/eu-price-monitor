@@ -409,6 +409,16 @@
   "model": "37599-989-989",
   "brand": "Jabra"
  },
+ "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100188293": {
+  "ean": "5706991035032",
+  "model": "37599-989-898",
+  "brand": "Jabra"
+ },
+ "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100188296": {
+  "ean": "5706991035063",
+  "model": "37599-989-999",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve3-75-Headset/html/product/100188679": {
   "ean": "5706991035025",
   "model": "37599-989-889",
@@ -1373,6 +1383,11 @@
   "ean": null,
   "model": null,
   "brand": "Huawei"
+ },
+ "https://www.coolblue.nl/product/953675/jlab-epic-sport-anc-3-tws-zwart.html": {
+  "ean": null,
+  "model": "IEUEBEPICSPT3RBLK82",
+  "brand": "JLAB"
  },
  "https://www.coolblue.nl/product/953676/jlab-jbuds-sport-anc-4-grijs.html": {
   "ean": null,
