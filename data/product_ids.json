@@ -439,6 +439,11 @@
   "model": "38599-989-999",
   "brand": "Jabra"
  },
+ "https://www.alternate.de/Jabra/Evolve3-85-Headset/html/product/100188231": {
+  "ean": "5706991034509",
+  "model": "38599-989-898",
+  "brand": "Jabra"
+ },
  "https://www.alternate.de/Jabra/Evolve3-85-Headset/html/product/100188680": {
   "ean": "5706991034455",
   "model": "38599-999-899",
@@ -1849,6 +1854,11 @@
   "model": "JBLT680NCBLK",
   "brand": "JBL"
  },
+ "https://www.coolblue.nl/product/972168/jbl-tune-680nc-blauw.html": {
+  "ean": null,
+  "model": "JBLT680NCBLU",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/972170/jbl-tune-780nc-goud.html": {
   "ean": null,
   "model": "JBLT780NCBEG",
@@ -2172,6 +2182,11 @@
  "https://www.coolblue.nl/product/979701/shokz-opendots-2-wit.html": {
   "ean": null,
   "model": "E320-ST-WT",
+  "brand": "Shokz"
+ },
+ "https://www.coolblue.nl/product/979703/shokz-opendots-air-zwart.html": {
+  "ean": null,
+  "model": "E210-ST-BK",
   "brand": "Shokz"
  },
  "https://www.coolblue.nl/product/979704/shokz-opendots-air-paars.html": {
@@ -5567,6 +5582,11 @@
  "https://www.morele.net/sluchawki-philips-tat1300-niebieskie-tat1300lb-00-600134774/": {
   "ean": "4895229176959",
   "model": "TAT1300LB/00",
+  "brand": "Philips"
+ },
+ "https://www.morele.net/sluchawki-philips-tat1300-rozowe-tat1300pk-00-600149917/": {
+  "ean": "4895229176966",
+  "model": "TAT1300PK/00",
   "brand": "Philips"
  },
  "https://www.morele.net/sluchawki-philips-tat2139bk-00-13331014/": {
