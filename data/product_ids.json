@@ -1654,6 +1654,11 @@
   "model": "A3388G21",
   "brand": "Soundcore by Anker"
  },
+ "https://www.coolblue.nl/product/964870/jbl-sense-lite-beige.html": {
+  "ean": null,
+  "model": "JBLSENSELITEBEG",
+  "brand": "JBL"
+ },
  "https://www.coolblue.nl/product/964871/jbl-sense-lite-zwart.html": {
   "ean": null,
   "model": "JBLSENSELITEBLK",
@@ -1848,6 +1853,11 @@
   "ean": null,
   "model": "A10600125",
   "brand": "Nothing Tech"
+ },
+ "https://www.coolblue.nl/product/970610/google-pixel-buds-2a-zwart.html": {
+  "ean": null,
+  "model": "GA06155-EU",
+  "brand": "Google"
  },
  "https://www.coolblue.nl/product/972167/jbl-tune-680nc-zwart.html": {
   "ean": null,
@@ -2419,6 +2429,11 @@
   "model": "WHCH535B.CE7",
   "brand": "Sony"
  },
+ "https://www.coolblue.nl/product/985296/sony-wh-ch535-wit.html": {
+  "ean": null,
+  "model": "WHCH535W.CE7",
+  "brand": "Sony"
+ },
  "https://www.coolblue.nl/product/985297/sony-wh-ch535-blauw.html": {
   "ean": null,
   "model": "WHCH535L.CE7",
@@ -2508,6 +2523,11 @@
   "ean": null,
   "model": "MKFT4ZM/A",
   "brand": "Apple"
+ },
+ "https://www.coolblue.nl/product/986815/bose-sport-open-earbuds-zwart.html": {
+  "ean": null,
+  "model": "901149-0010",
+  "brand": "Bose"
  },
  "https://www.coolblue.nl/product/986817/bose-sport-open-earbuds-groen.html": {
   "ean": null,
@@ -4749,6 +4769,11 @@
   "model": "D1402G11",
   "brand": "Anker"
  },
+ "https://www.morele.net/sluchawki-anker-soundcore-space-one-czarne-a3035g11-13129540/": {
+  "ean": "194644138646",
+  "model": "A3035G11",
+  "brand": "Anker"
+ },
  "https://www.morele.net/sluchawki-anker-soundcore-space-one-pro-biale-a3062g21-14187468/": {
   "ean": "194644186838",
   "model": "A3062G21",
@@ -4906,6 +4931,11 @@
  },
  "https://www.morele.net/sluchawki-baseus-bowie-mc1-pro-ows-czarne-15719682/": {
   "ean": "6932172694920",
+  "model": null,
+  "brand": "Baseus"
+ },
+ "https://www.morele.net/sluchawki-baseus-bowie-mc1-pro-ows-srebrne-15843485/": {
+  "ean": "6932172694890",
   "model": null,
   "brand": "Baseus"
  },
@@ -5129,6 +5159,16 @@
   "model": "AUFEAR-1ZW-WW2",
   "brand": "Fairphone"
  },
+ "https://www.morele.net/sluchawki-gembird-tws-03-w-15516701/": {
+  "ean": "8716309134552",
+  "model": "TWS-03-W",
+  "brand": "Gembird"
+ },
+ "https://www.morele.net/sluchawki-hama-spirit-calm-for-sleep-001841810000-15059932/": {
+  "ean": "4047443532169",
+  "model": null,
+  "brand": "Hama"
+ },
  "https://www.morele.net/sluchawki-hifiman-deva-pro-9707168/": {
   "ean": "6925624202217",
   "model": null,
@@ -5343,6 +5383,11 @@
   "ean": "812887019705",
   "model": "IEUEBGAIRSPRTRTEL124",
   "brand": "JLab Audio"
+ },
+ "https://www.morele.net/sluchawki-lenovo-dual-mode-wireless-anc-6550-czarne-4xd1s19778-15603133/": {
+  "ean": "195892122227",
+  "model": "4XD1S19778",
+  "brand": "Lenovo"
  },
  "https://www.morele.net/sluchawki-lenovo-wireless-2000-czarne-gxd1w20502-600868582/": {
   "ean": "195892146278",
@@ -5867,6 +5912,11 @@
  "https://www.morele.net/sluchawki-soundcore-sleep-a20-biale-a6611g21-14206380/": {
   "ean": "194644186982",
   "model": "A6611G21",
+  "brand": "Soundcore"
+ },
+ "https://www.morele.net/sluchawki-soundcore-sport-x20-biale-13260470/": {
+  "ean": "194644187002",
+  "model": "A3968G21",
   "brand": "Soundcore"
  },
  "https://www.morele.net/sluchawki-soundcore-sport-x20-czarne-a3968g11-13260466/": {
